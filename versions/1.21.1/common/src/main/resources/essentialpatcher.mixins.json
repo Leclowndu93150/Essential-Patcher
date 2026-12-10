@@ -2,6 +2,7 @@
   "required": true,
   "minVersion": "0.8",
   "package": "com.leclowndu93150.essentialpatcher.mixin",
+  "plugin": "com.leclowndu93150.essentialpatcher.EssentialpatcherMixinPlugin",
   "compatibilityLevel": "JAVA_21",
   "mixins": [
     "cosmetics.CosmeticsManagerMixin",

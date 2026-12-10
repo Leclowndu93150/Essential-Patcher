@@ -3,7 +3,7 @@ plugins {
 }
 
 group = "com.leclowndu93150"
-version = "1.0.10"
+version = "1.0.11"
 
 prism {
     curseMaven()
@@ -17,7 +17,7 @@ prism {
 
     publishing {
 
-        changelog = "fixed the game crashing on startup with Essential 1.5.1, fixed the shader glint fix with Essential 1.5.1, Disable Telemetry now also blocks shared-world telemetry, Fabric API is now listed as required, now requires Essential 1.5.1 (1.4.1.1 on 1.21.2, 1.21.3, 1.21.5-1.21.7 and 1.21.9)"
+        changelog = "fixed the game crashing on startup with Essential 1.5.3, fixed 1.20.1 crashing on the title screen when Hide Menu Paperdoll is on"
         curseforge {
             accessToken = providers.environmentVariable("CURSEFORGE_TOKEN")
             projectId = "1555663"
@@ -47,6 +47,7 @@ prism {
             modCompileOnly("curse.maven:yacl-667299:7437845")
             compileOnly("org.jetbrains.kotlin:kotlin-stdlib:2.1.20")
             compileOnly("org.jetbrains.kotlinx:kotlinx-serialization-json:1.9.0")
+            compileOnly("org.ow2.asm:asm-tree:9.3")
         }
         fabric {
             publishingDependencies {
@@ -84,6 +85,7 @@ prism {
             modCompileOnly("curse.maven:yacl-667299:7437845")
             compileOnly("org.jetbrains.kotlin:kotlin-stdlib:2.1.20")
             compileOnly("org.jetbrains.kotlinx:kotlinx-serialization-json:1.9.0")
+            compileOnly("org.ow2.asm:asm-tree:9.3")
         }
         fabric {
             publishingDependencies {
@@ -113,6 +115,7 @@ prism {
             modCompileOnly("curse.maven:yacl-667299:7437853")
             compileOnly("org.jetbrains.kotlin:kotlin-stdlib:2.1.20")
             compileOnly("org.jetbrains.kotlinx:kotlinx-serialization-json:1.9.0")
+            compileOnly("org.ow2.asm:asm-tree:9.3")
         }
         fabric {
             publishingDependencies {
@@ -141,6 +144,7 @@ prism {
             modCompileOnly("curse.maven:yacl-667299:7437853")
             compileOnly("org.jetbrains.kotlin:kotlin-stdlib:2.1.20")
             compileOnly("org.jetbrains.kotlinx:kotlinx-serialization-json:1.9.0")
+            compileOnly("org.ow2.asm:asm-tree:9.3")
         }
         fabric {
             publishingDependencies {
@@ -170,6 +174,7 @@ prism {
             modCompileOnly("curse.maven:yacl-667299:7904436")
             compileOnly("org.jetbrains.kotlin:kotlin-stdlib:2.1.20")
             compileOnly("org.jetbrains.kotlinx:kotlinx-serialization-json:1.9.0")
+            compileOnly("org.ow2.asm:asm-tree:9.3")
         }
         fabric {
             publishingDependencies {
@@ -198,6 +203,7 @@ prism {
             modCompileOnly("curse.maven:yacl-667299:8935498")
             compileOnly("org.jetbrains.kotlin:kotlin-stdlib:2.1.20")
             compileOnly("org.jetbrains.kotlinx:kotlinx-serialization-json:1.9.0")
+            compileOnly("org.ow2.asm:asm-tree:9.3")
         }
         fabric {
             publishingDependencies {
@@ -221,6 +227,7 @@ prism {
             localJar("libs/essential-1.19.2.jar")
             compileOnly("org.jetbrains.kotlin:kotlin-stdlib:2.1.20")
             compileOnly("org.jetbrains.kotlinx:kotlinx-serialization-json:1.9.0")
+            compileOnly("org.ow2.asm:asm-tree:9.3")
         }
         fabric {
             publishingDependencies {
@@ -253,6 +260,7 @@ prism {
             modCompileOnly("curse.maven:yacl-667299:6336646")
             compileOnly("org.jetbrains.kotlin:kotlin-stdlib:2.1.20")
             compileOnly("org.jetbrains.kotlinx:kotlinx-serialization-json:1.9.0")
+            compileOnly("org.ow2.asm:asm-tree:9.3")
         }
         fabric {
             publishingDependencies {

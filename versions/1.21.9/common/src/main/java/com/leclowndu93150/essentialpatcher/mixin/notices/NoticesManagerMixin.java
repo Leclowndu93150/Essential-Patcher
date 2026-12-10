@@ -5,6 +5,7 @@ import gg.essential.network.connectionmanager.notices.NoticesManager;
 import gg.essential.notices.NoticeType;
 import gg.essential.notices.model.Notice;
 import org.spongepowered.asm.mixin.Mixin;
+import org.spongepowered.asm.mixin.Pseudo;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
@@ -13,7 +14,8 @@ import java.util.Collection;
 import java.util.EnumSet;
 import java.util.Set;
 
-@Mixin(value = NoticesManager.class, remap = false)
+@Pseudo
+@Mixin(value = NoticesManager.class, targets = "gg.essential.network.connectionmanager.notices.NoticesManagerImpl", remap = false)
 public class NoticesManagerMixin {
 
     @Inject(method = "populateNotices", at = @At("HEAD"))

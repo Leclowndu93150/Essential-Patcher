@@ -4,11 +4,13 @@ import com.leclowndu93150.essentialpatcher.config.PatcherConfig;
 import gg.essential.connectionmanager.common.packet.telemetry.ClientTelemetryPacket;
 import gg.essential.network.connectionmanager.telemetry.TelemetryManager;
 import org.spongepowered.asm.mixin.Mixin;
+import org.spongepowered.asm.mixin.Pseudo;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
-@Mixin(value = TelemetryManager.class, remap = false)
+@Pseudo
+@Mixin(value = TelemetryManager.class, targets = "gg.essential.network.connectionmanager.telemetry.TelemetryManagerImpl", remap = false)
 public class TelemetryManagerMixin {
 
     @Inject(method = "enqueue", at = @At("HEAD"), cancellable = true)
