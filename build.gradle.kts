@@ -3,7 +3,7 @@ plugins {
 }
 
 group = "com.leclowndu93150"
-version = "1.0.11"
+version = "1.0.12"
 
 prism {
     curseMaven()
@@ -218,6 +218,37 @@ prism {
                 localJar("libs/essential-26.3.jar")
                 modImplementation("curse.maven:yacl-667299:8935498")
                 modCompileOnly("curse.maven:modmenu-308702:8958984")
+            }
+        }
+    }
+
+    version("26.4") {
+        minecraftVersions("26.4", "26.4.1")
+        changelog = "Added Minecraft 26.4 and 26.4.1"
+        publishingDependencies {
+            requires("yacl")
+        }
+        common {
+            localJar("libs/essential-26.4.jar")
+            localJar("libs/elementa-787.jar")
+            modCompileOnly("curse.maven:yacl-667299:10154149")
+            compileOnly("org.jetbrains.kotlin:kotlin-stdlib:2.1.20")
+            compileOnly("org.jetbrains.kotlinx:kotlinx-serialization-json:1.9.0")
+            compileOnly("org.ow2.asm:asm-tree:9.3")
+        }
+        fabric {
+            publishingDependencies {
+                requires("fabric-api")
+            }
+            loaderVersion = "0.20.1"
+            fabricApi("0.169.4+26.4")
+            mixins {
+                disableAutoDetect()
+            }
+            dependencies {
+                localJar("libs/essential-26.4.jar")
+                modImplementation("curse.maven:yacl-667299:10154149")
+                modCompileOnly("curse.maven:modmenu-308702:10155875")
             }
         }
     }
